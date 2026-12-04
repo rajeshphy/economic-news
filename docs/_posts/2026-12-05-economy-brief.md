@@ -1,0 +1,46 @@
+---
+layout: default
+title: "Rbi and rates and inflation and macro data for India market awareness"
+date: 2026-12-04T22:04:53.024906+00:00
+summary: "Rbi and rates and inflation and macro data for India market awareness"
+run_time_ist: "3:34AM"
+---
+
+<article class="digest-post">
+  <a class="back-link" href="{{ '/' | relative_url }}">Economy Brief</a>
+  <p class="post-meta">Headline Digest: 3:34AM</p>
+
+
+<h2 class="section-title">India Markets</h2>
+
+<ul class="digest-points">
+  <li><strong>The Times of India:</strong> EMIs to rise as RBI ups repo rate 50 bps, biggest increase in 4 years - The Times of India<span class="source-chips"><a href="https://news.google.com/rss/articles/CBMi6gFBVV95cUxNN0VIUzJXRVFVNGM5YVlraFBfakZ6clBHZE85WGFtbkdqSWJtNkEtdzNGMFdGY19LODF5OGVxV3pHNkRJdXVRVi1uY29DcnA4NTdPUmpwaFEySWRjcWtoWkdoRmpQWGFpZHNaR0ktVHhjQ2VXZms0YWw0bG5jYmJHUVZmdUxGQTlGMmQwengtVFlYVkZwV3FEVzNBV2g2cjBwbGt4ZTU4SkE4QlMyZ0NJX084UUlsQktYQmQxSVU5eTBpTXhuWTJhdFp6ZEdUMkZOc0FMUUJKMEJjNzdEemxEeFFoajZDbDhqSHfSAe8BQVVfeXFMT0N1Q1BRZUJ5bHRQenhyTTMwSURwaXpsa1Rla25BSXBxSmJXS0R0clVYdUlSaW1sclRfWWYzUXZ5Ui1zLWVhTU9nZVRNTG5SZmZUdi13eDlhRjNmT2VEUzB3VjZ2MVZPck1DLXJhNDd6NVVSeGRlVk5HbEREenVUTlo3R3VRVG9qbk5nUDc3dmhEb0tLUk5IT3VuclQ0MFpyOFRwSzduUnlFWjhaTElTWTNHVU1FcVloZHpGRnBoNXdoS3UxZ0pucGdiNko5dElYN0xRVDdxdmc3U2lkTzlxMmV0ZmRpTlo1MWU4QVlKVkU?oc=5&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen" target="_blank" rel="noopener noreferrer">I1</a></span></li>
+  <li><strong>theopenpress.in:</strong> Stock Market Today, 5 December 2026: Sensex Jumps 430 Points, Nifty Closes Near 25,700 After RBI Rate Hike - theopenpress.in<span class="source-chips"><a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxOX3U4eUJzajl4eEl1RFdXNmNOYXQ1ZDJQVWVHYlplQVN5WW8yOWpHOGJ5YTAzcGgxTk9lMlpuMHBXTGxOMUZ0NnB0d0g4MV9sRXluQWQzUm1rSVZFQXd5VTFkQjRsV0I0ZVQyRFJVeEtvOXY0YXd6WFNtTUdrRkFLbkdDdnIxZw?oc=5&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen" target="_blank" rel="noopener noreferrer">I2</a></span></li>
+  <li><strong>Informist:</strong> RBI Watch: MPC delivers the punch on inflation but Malhotra softens the blow - Informist<span class="source-chips"><a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxOM0FCVm4xZzFWUHk2bHA5cjN0U1Q2Y1ZESlQxa0VYamZHMENNa09pd1FHTWo3MWV4blBVNDhDeHBPdFRLSTBKVHF5emcteTFsWXRReEc0MW5fQk9JQ1dfVC1UYUtmb3EycDBmQTlOenFteDB1blpYcnlqRVpQRlN6b1FIUEpjTGduWGppZFpmVXFyN3NaelFaZ1BjR0ZvY3JKSFhZczZabW5yOGRnTGs0UlF2eXZfUlpmc0E?oc=5&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen" target="_blank" rel="noopener noreferrer">I3</a></span></li>
+  <li><strong>News On AIR:</strong> RBI Monetary Policy Committee begins its three-day policy meeting in Mumbai - News On AIR<span class="source-chips"><a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxNek5ocHRxLVBaWnZaX3N6eExmMUdJUXV0SmZqM2tpdVJaN0FhU1gzZEdJTEVhZlpNc0Q0cWl5ZTRKTnduWVN2a3d0Wl90eW93NWdXSTdDa0VOYXE1dVZxM0xPZ0RWVXM5NU9RbkhtSEw5TUNfMW5UVlFMU1RLOHQzT1FWLURTem1taVRPY1V5aDNTcU44bUxTWi1YVG16QzdROENn?oc=5&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen" target="_blank" rel="noopener noreferrer">I4</a></span></li>
+</ul>
+
+<h2 class="section-title">Global Cues</h2>
+
+<ul class="digest-points">
+  <li><strong>The Indian Awaaz:</strong> Gold, silver tumble as RBI rate hike, strong dollar trigger heavy selling - The Indian Awaaz<span class="source-chips"><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxOUjRHV3NJUVhLNEd5RFdfN3JIMU5qTFRRZFJFUEFacXlNbGgySWFsNzZDSWwtVXZyWE9rbzhEb0FVNDJNZTN4VXpDYjFPdkNQOHZ2eGtlQmc5YnVLM0Uyd2NHeHdBTmJOTV9vYkRwM0tlM1VIMy11UEp6Qm1fNURsQ3RKUDNJV192YjVoSG9RanZrblV6LUxsX1Q0VjhKdkFi?oc=5&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen" target="_blank" rel="noopener noreferrer">W1</a></span></li>
+</ul>
+
+<details class="tp-sources">
+<summary>Sources considered</summary>
+
+<ul class="source-list">
+  <li><a href="https://news.google.com/rss/articles/CBMi6gFBVV95cUxNN0VIUzJXRVFVNGM5YVlraFBfakZ6clBHZE85WGFtbkdqSWJtNkEtdzNGMFdGY19LODF5OGVxV3pHNkRJdXVRVi1uY29DcnA4NTdPUmpwaFEySWRjcWtoWkdoRmpQWGFpZHNaR0ktVHhjQ2VXZms0YWw0bG5jYmJHUVZmdUxGQTlGMmQwengtVFlYVkZwV3FEVzNBV2g2cjBwbGt4ZTU4SkE4QlMyZ0NJX084UUlsQktYQmQxSVU5eTBpTXhuWTJhdFp6ZEdUMkZOc0FMUUJKMEJjNzdEemxEeFFoajZDbDhqSHfSAe8BQVVfeXFMT0N1Q1BRZUJ5bHRQenhyTTMwSURwaXpsa1Rla25BSXBxSmJXS0R0clVYdUlSaW1sclRfWWYzUXZ5Ui1zLWVhTU9nZVRNTG5SZmZUdi13eDlhRjNmT2VEUzB3VjZ2MVZPck1DLXJhNDd6NVVSeGRlVk5HbEREenVUTlo3R3VRVG9qbk5nUDc3dmhEb0tLUk5IT3VuclQ0MFpyOFRwSzduUnlFWjhaTElTWTNHVU1FcVloZHpGRnBoNXdoS3UxZ0pucGdiNko5dElYN0xRVDdxdmc3U2lkTzlxMmV0ZmRpTlo1MWU4QVlKVkU?oc=5&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen" target="_blank" rel="noopener noreferrer">[I1] EMIs to rise as RBI ups repo rate 50 bps, biggest increase in 4 years - The Times of India</a> The Times of India</li>
+  <li><a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxOX3U4eUJzajl4eEl1RFdXNmNOYXQ1ZDJQVWVHYlplQVN5WW8yOWpHOGJ5YTAzcGgxTk9lMlpuMHBXTGxOMUZ0NnB0d0g4MV9sRXluQWQzUm1rSVZFQXd5VTFkQjRsV0I0ZVQyRFJVeEtvOXY0YXd6WFNtTUdrRkFLbkdDdnIxZw?oc=5&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen" target="_blank" rel="noopener noreferrer">[I2] Stock Market Today, 5 December 2026: Sensex Jumps 430 Points, Nifty Closes Near 25,700 After RBI Rate Hike - theopenpress.in</a> theopenpress.in</li>
+  <li><a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxOM0FCVm4xZzFWUHk2bHA5cjN0U1Q2Y1ZESlQxa0VYamZHMENNa09pd1FHTWo3MWV4blBVNDhDeHBPdFRLSTBKVHF5emcteTFsWXRReEc0MW5fQk9JQ1dfVC1UYUtmb3EycDBmQTlOenFteDB1blpYcnlqRVpQRlN6b1FIUEpjTGduWGppZFpmVXFyN3NaelFaZ1BjR0ZvY3JKSFhZczZabW5yOGRnTGs0UlF2eXZfUlpmc0E?oc=5&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen" target="_blank" rel="noopener noreferrer">[I3] RBI Watch: MPC delivers the punch on inflation but Malhotra softens the blow - Informist</a> Informist</li>
+  <li><a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxNek5ocHRxLVBaWnZaX3N6eExmMUdJUXV0SmZqM2tpdVJaN0FhU1gzZEdJTEVhZlpNc0Q0cWl5ZTRKTnduWVN2a3d0Wl90eW93NWdXSTdDa0VOYXE1dVZxM0xPZ0RWVXM5NU9RbkhtSEw5TUNfMW5UVlFMU1RLOHQzT1FWLURTem1taVRPY1V5aDNTcU44bUxTWi1YVG16QzdROENn?oc=5&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen" target="_blank" rel="noopener noreferrer">[I4] RBI Monetary Policy Committee begins its three-day policy meeting in Mumbai - News On AIR</a> News On AIR</li>
+  <li><a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxORGlCTWoxREw1akx4MkFxYmxWSzY5TER2Uk1uLW42dElNbUdkZUszOEUwWl9GSTJBeGRHcndqSGRjckZQVkpmOFVqams5VlJSSU9feW9mOE4xRktPWVhxWm5GN2JlMXp5WFBRcHhpYWk3SHdZV000WGxUalJyLWgwdHRIWnNTQU4zQzY5aDY3TEhOS1BtenVHLUV3RWlhWTg?oc=5&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen" target="_blank" rel="noopener noreferrer">[I5] India&#x27;s GDP Grows 7.9% in Q2, but Consumer Spending Faces Risks - Industry Odisha</a> Industry Odisha</li>
+  <li><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQdUh2TkVPRDNyazJqejB4NDJQXzZ2c25Ka2FSYUs1TElaLWYtWm5kVWVINkZoakRFdDN2RmFaR3lra1ktVWFOWFhLQ1h5dHZNSmVYTVNtdjVBYjJrd2Q5WjRTMnhhR3NfNl9rbWkyRmIwbldDYnVfNExyUGJndmtUb1B4bFZTSy1RLU1WTVpIdVVnbzRUWUFlNXNKR1k0OWZBSzQyaV9WUQ?oc=5&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen" target="_blank" rel="noopener noreferrer">[I6] India’s central bank raises rates by 50 basis points as inflation broadens - The Real Economy Blog</a> The Real Economy Blog</li>
+  <li><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQMDA0YnRNN0l6bUxUWFlHbEZFREhTNGRMLUVzdmpRUDREemRYay16MEotZ3p0dEREMXgyU0VnN1FDT3hCX3ZISlVSczhwMDVQQUl2M0RVXzlsYnlSeG56eEJUVk5jNUxFZC1DdExKVWt0ZzM1T2YtNlFtc1NSazgtY3pGbjREZ2FzOTQxTFVrT0p5dXFaUE90TXFNZnllRGRIMUpnTjdLTkN4YUZPeC1XOA?oc=5&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen" target="_blank" rel="noopener noreferrer">[I7] RBI’s Half-Point Rate Shock Signals More Tightening Ahead - Bloomberg.com</a> Bloomberg.com</li>
+  <li><a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNk5EMjItNnBib21rckNpbUhXNkljUjJ4T3JUMWJjVHZra2lBaEY0TGRaTjJ4bkx5UFJfMkdfVWh6WXpEU1NFME1vX2hNcFVsWWU4Z1NucEtwRTBVWGV3aXRrMUlUTDNpVnc1ZDVwLVgwRkpfUklvOVdkakJoQ0phaFhwNVBWY21QbTVqRXdELWJrZENOODYtc2Fjc3NsdGlsdDM1OFRvLUlMbDNLWnliamVLdTVTM0p4cWhFSWJQcEp4dUp3MVdYUEFuM2tKN2FHNS1YcHJORk4xREk?oc=5&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen" target="_blank" rel="noopener noreferrer">[I8] Wendt India Ltd Downgraded to Sell Amid Technical Weakness and Valuation Concerns - MarketsMojo</a> MarketsMojo</li>
+  <li><a href="https://news.google.com/rss/articles/CBMi6wFBVV95cUxNM3E4YmZ3QXZzdHBvZUtVMlRrdjRESFlHUmY3MXpMNWxtSjBwMEJlTnlTQm1hNHp0TlV1R2JPc1kzMXIzWnZ3MDlTdHhYakhtSDA2b1d1MHliVTJjSnM3aGlFN2VRY3MtYTV1QUJMMjlMUVExVzZhYXJybDRwRUNqT05SZ3IxclJ1N3ZRTGxNcWhRQUw2R1pGNUZqTG5BSGxzNXFya3B2ZkM5aUR2Q3E5TWVmbHcySDd4bnowU2xDRWRnYndibG5hTEpDWUJqQzVNbm5WSU4yUVV6U093dEFiR1RFaEJ6dVR0ZW1F?oc=5&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen" target="_blank" rel="noopener noreferrer">[I9] Alfa Ica (India) Ltd Downgraded to Strong Sell Amid Technical Weakness and Fundamental Concerns - MarketsMojo</a> MarketsMojo</li>
+  <li><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxOUjRHV3NJUVhLNEd5RFdfN3JIMU5qTFRRZFJFUEFacXlNbGgySWFsNzZDSWwtVXZyWE9rbzhEb0FVNDJNZTN4VXpDYjFPdkNQOHZ2eGtlQmc5YnVLM0Uyd2NHeHdBTmJOTV9vYkRwM0tlM1VIMy11UEp6Qm1fNURsQ3RKUDNJV192YjVoSG9RanZrblV6LUxsX1Q0VjhKdkFi?oc=5&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen" target="_blank" rel="noopener noreferrer">[W1] Gold, silver tumble as RBI rate hike, strong dollar trigger heavy selling - The Indian Awaaz</a> The Indian Awaaz</li>
+</ul>
+
+</details>
+</article>
